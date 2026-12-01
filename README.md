@@ -105,7 +105,7 @@ When installing an update of Challenge Mode, make sure to delete the previous Ch
 - Right click the game again and click Manage Mods, to check if the mod is properly enabled.
 
 ##### On Switch hardware (atmosphere)
-- [Download Ultracam](https://github.com/MaxLastBreath/nx-optimizer) and install it.
+- [Download Ultracam](https://github.com/MaxLastBreath/nx-optimizer) and install it (may require the public beta which is available on their server).
 - Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180.zip`).
 - In your modded Switch SD Card, navigate to `atmosphere\contents\0100F2C0115B6000` and extract the `romfs` and `exefs` folders from the mod archive in it.
 - Rename the `romfs` folder to `romfslite`.
