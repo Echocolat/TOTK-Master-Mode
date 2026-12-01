@@ -67,11 +67,11 @@ This mod comes with multiple options to enhance your experience. Recommended opt
 
 ### How to install on TKMM
 
-Make sure that you are not playing on version 1.0.0, which is not supported. If you are playing on hardware Switch with firmware 20 or later, you will also need to use romfslite, which is present by default in TKMM. If you're playing on version 1.4.3, know that TKMM can install the mod fine, but that it will not work on Switch hardware at the moment because Ultracam wasn't updated to support 1.4.3 yet (and so no mod can be launched on 1.4.3 on hardware Switch)
+Make sure that you are not playing on version 1.0.0, which is not supported. If you are playing on hardware Switch with firmware 20 or later, you will also need to use romfslite, which is present by default in TKMM.
 
 Download the .tkcl file in the Discord server linked above, in the #mod-updates channel.
 
-Make sure you're using a version that's at least as recent as v2.1.6. This should merge fine with any other middle-sized mod that works fine with TKMM. **However, avoid merging with bigger mods such as The Second Quest or Waikuteru's Randomizer, as those mods will require a compatibility patch to ensure the new content of Challenge Mode is properly integrated in the new systems of those bigger mods. Some options do not work with each other by design, so make sure to read their description when the title of the option tells you to do so.**
+Make sure you're using a version that's at least as recent as v2.2.4. This should merge fine with any other middle-sized mod that works fine with TKMM. **However, avoid merging with bigger mods such as The Second Quest or Waikuteru's Randomizer, as those mods will require a compatibility patch to ensure the new content of Challenge Mode is properly integrated in the new systems of those bigger mods. Some options do not work with each other by design, so make sure to read their description when the title of the option tells you to do so.**
 
 #### Compatibility Patches
 
@@ -86,27 +86,27 @@ In case you use Depths of the Kingdom and Challenge Mode at the same time, you n
 
 ### How to install without TKMM, unrecommended
 
-Make sure that you are playing on version 1.4.2 of the game, which is the only supported version when not using TKMM.
+Make sure that you are playing on version 1.4.3 of the game, which is the only supported version when not using TKMM.
 
-First of all, make sure you are not using other mods at the same time (except for Performance mods like [Ultracam](https://gamebanana.com/mods/480138), and mods that do not edit any of the system files).
+First of all, make sure you are not using other mods at the same time (except for Performance mods like [Ultracam](https://github.com/MaxLastBreath/nx-optimizer), and mods that do not edit any of the system files).
 
 When installing an update of Challenge Mode, make sure to delete the previous Challenge Mode installation(s).
 
 ##### On Yuzu (and forks)
-- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180_recommended.zip`).
+- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180.zip`).
 - In Yuzu, right click on the game and click Open mod folder.
 - Extract the .zip file inside the mod folder.
 - Right click the game again and click Properties, to check if the mod is properly enabled.
 
 ##### On Ryujinx (and forks)
-- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180_recommended.zip`).
+- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180.zip`).
 - In Ryujinx, right click on the game and click Open mod data location.
 - Extract the .zip file inside the mod folder.
 - Right click the game again and click Manage Mods, to check if the mod is properly enabled.
 
 ##### On Switch hardware (atmosphere)
-- [Download Ultracam v3 or later](https://www.nxoptimizer.com/releases/3.2/) and install it.
-- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180_recommended.zip`).
+- [Download Ultracam](https://github.com/MaxLastBreath/nx-optimizer) and install it.
+- Download the version of the mod that you want. (e.g. if you want the recommended build, download `challenge_mode_180.zip`).
 - In your modded Switch SD Card, navigate to `atmosphere\contents\0100F2C0115B6000` and extract the `romfs` and `exefs` folders from the mod archive in it.
 - Rename the `romfs` folder to `romfslite`.
 - In your modded Switch SD Card, navigate to `atmosphere\contents\0100F2C0115B6000\exefs`, locate the IPS file inside, and cut paste it in `atmosphere\exefs_patches\Challenge Mode`. If that folder doesn't exist, create it.
