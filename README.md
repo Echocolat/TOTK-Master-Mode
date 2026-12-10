@@ -1,6 +1,8 @@
-## TOTK Challenge Mode (v1.8.0)
+## TOTK Challenge Mode (v1.8.1)
 
 [Discord Server](https://discord.gg/Z35qfGBTeH)
+
+This mod supports all languages that the game supports except for Thai.
 
 ### Mod description
 
@@ -67,7 +69,7 @@ This mod comes with multiple options to enhance your experience. Recommended opt
 
 ### How to install on TKMM
 
-Make sure that you are not playing on version 1.0.0, which is not supported. If you are playing on hardware Switch with firmware 20 or later, you will also need to use romfslite, which is present by default in TKMM.
+Make sure that you are not playing on version 1.0.0 or 1.5.0, which are not supported. If you are playing on hardware Switch with firmware 20 or later, you will also need to use romfslite, which is present by default in TKMM.
 
 Download the .tkcl file in the Discord server linked above, in the #mod-updates channel.
 
@@ -77,7 +79,7 @@ Make sure you're using a version that's at least as recent as v2.2.4. This shoul
 
 **When installing Compatibility Patches please read attentively the instructions in the TKCL of the Patch.**
 
-Depths of the Kingdom: [Download compatibility patch](https://github.com/Echocolat/TOTK-Master-Mode/blob/main/Tkcl%20files/CM%201.8.0%20x%20DotK%202.0.0%20Compatibility%20Patch.tkcl?raw=true) - *Target version is 2.0.0*
+Depths of the Kingdom: [Download compatibility patch](https://github.com/Echocolat/TOTK-Master-Mode/blob/main/Tkcl%20files/CM%201.8.1%20x%20DotK%202.0.0%20Compatibility%20Patch.tkcl?raw=true) - *Target version is 2.0.0*
 
 In case you use Depths of the Kingdom and Challenge Mode at the same time, you need to use the following priority order in TKMM:
 - Challenge Mode x Depths of the Kingdom Compatibility Patch
@@ -93,20 +95,20 @@ First of all, make sure you are not using other mods at the same time (except fo
 When installing an update of Challenge Mode, make sure to delete the previous Challenge Mode installation(s).
 
 ##### On Yuzu (and forks)
-- Download `challenge_mode_180.rar`.
+- Download `challenge_mode_181.rar`.
 - In Yuzu, right click on the game and click Open mod folder.
 - Extract the .zip file inside the mod folder.
 - Right click the game again and click Properties, to check if the mod is properly enabled.
 
 ##### On Ryujinx (and forks)
-- Download `challenge_mode_180.rar`.
+- Download `challenge_mode_181.rar`.
 - In Ryujinx, right click on the game and click Open mod data location.
 - Extract the .zip file inside the mod folder.
 - Right click the game again and click Manage Mods, to check if the mod is properly enabled.
 
 ##### On Switch hardware (atmosphere)
 - [Download Ultracam](https://github.com/MaxLastBreath/nx-optimizer) and install it (may require the public beta which is available on their server).
-- Download `challenge_mode_180.rar`.
+- Download `challenge_mode_181.rar`.
 - In your modded Switch SD Card, navigate to `atmosphere\contents\0100F2C0115B6000` and extract the `romfs` and `exefs` folders from the mod archive in it.
 - Rename the `romfs` folder to `romfslite`.
 - In your modded Switch SD Card, navigate to `atmosphere\contents\0100F2C0115B6000\exefs`, locate the IPS file inside, and cut paste it in `atmosphere\exefs_patches\Challenge Mode`. If that folder doesn't exist, create it.
@@ -119,7 +121,7 @@ Challenge Mode has very low or inexistant negative impact on performance on Ryub
 
 ALWAYS BACK UP YOUR SAVE FILES BEFORE ENABLING OR DISABLING THE MOD. Saving the game with the mod disabled will not get rid of the new materials, weapons, armors etc. Challenge Mode adds from your save file, but as long as the mod is disabled said objects will not be able to be interacted with in your inventory, and trying to do anything with them may result in a freeze or a softlock. Saving with the mod disabled will also remove all the new Challenge Mode flags which means that any new enemy, chest, or weapon spawn will respawn for the next time you will play the mod on this save file, which can alter the player's experience. If you start a save file with Challenge Mode, it's better to not play said save file when Challenge Mode is disabled.
 
-### Known issues (v1.8.0)
+### Known issues (v1.8.1)
 - Health Regeneration sometimes crashes the game.
 
 ### If you encounter another issue
